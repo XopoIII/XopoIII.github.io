@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xopoiii.github.io/Plut/sitemap-index.xml
+Sitemap: https://xopoiii.github.io/chai/sitemap-index.xml

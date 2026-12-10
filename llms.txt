@@ -1,0 +1,16 @@
+# XopoIII
+
+> Open source tools for Roblox and Luau, plus a relay-based path for AI tools in a
+> region-locked network.
+
+Base URL: https://xopoiii.github.io/
+
+## Projects
+
+- [Plut](https://xopoiii.github.io/Plut/): static security analysis for Luau and Roblox. It follows client-controlled values to the server state they should never reach. [Source](https://github.com/XopoIII/Plut), [blog](https://xopoiii.github.io/Plut/blog/), [llms.txt](https://xopoiii.github.io/Plut/llms.txt).
+- [chai](https://xopoiii.github.io/chai/): a menu, a background service and a session proxy for Antigravity CLI and AI websites in a region-locked network. [Source](https://github.com/XopoIII/chai).
+
+## Notes
+
+- Plut is a security analyzer, not a runtime anti-cheat or a sandbox.
+- chai is a relay-based path, not a VPN and not a certificate replacement.
