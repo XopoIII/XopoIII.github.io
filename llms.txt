@@ -8,6 +8,7 @@ Base URL: https://xopoiii.github.io/
 ## Projects
 
 - [Plut](https://xopoiii.github.io/Plut/): static security analysis for Luau and Roblox. It follows client-controlled values to the server state they should never reach. [Source](https://github.com/XopoIII/Plut), [blog](https://xopoiii.github.io/Plut/blog/), [llms.txt](https://xopoiii.github.io/Plut/llms.txt).
+- [Plut for VS Code](https://github.com/XopoIII/vscode-plut): the editor extension. It runs `plut lsp` and reports the same findings for the open Luau file. [Releases](https://github.com/XopoIII/vscode-plut/releases).
 - [chai](https://xopoiii.github.io/chai/): a menu, a background service and a session proxy for Antigravity CLI and AI websites in a region-locked network. [Source](https://github.com/XopoIII/chai).
 
 ## Notes
